@@ -1,3 +1,5 @@
+### [Back](https://github.com/Tumbler/Dota2Drafter/wiki)
+
 All Hero view
 *   Display more information about the hero
   *     Stats/gains
@@ -18,3 +20,11 @@ Draft
 
 Content Packs
 *   Under File->Upload Content Pack (or something like that) have the ability to upload a zip that updates the current hero info
+
+Splash Screen
+*   Have a splash screen that displays while the program is loading resources
+
+Theme
+*   Change color theme to dark with red highlights
+
+### [Back](https://github.com/Tumbler/Dota2Drafter/wiki)
