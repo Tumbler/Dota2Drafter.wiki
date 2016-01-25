@@ -20,6 +20,7 @@ Draft
 
 Content Packs
 *   Under File->Upload Content Pack (or something like that) have the ability to upload a zip that updates the current hero info
+*   Update hero counters from weekly DotaBuff data
 
 Splash Screen
 *   Have a splash screen that displays while the program is loading resources
